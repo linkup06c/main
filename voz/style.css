@@ -1,0 +1,25 @@
+/* Avatar */
+.avatar-container {
+    position: relative;
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,.06);
+    object-fit: cover;
+    display: block;
+}
+
+.avatar-frame {
+    position: absolute;
+    top: -14px;
+    left: -15px;
+    width: 83px;
+    height: 83px;
+    pointer-events: none;
+}
